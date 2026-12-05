@@ -162,7 +162,7 @@ app.post("/chat-with-groq-tools", async (req, res) => {
 })
 
 app.get("/", (req, res) => {
-    return res.json({ message: "hello from AI server" })
+    return res.json({ message: "hello from Niranjan's AI server" })
 })
 
 app.listen(port, () => {
