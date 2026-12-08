@@ -5,6 +5,7 @@ TAVILY_API_KEY=""
 
 
 provide the keys and project ready to run 
-git clone then 
-npm i
-npm run dev
+
+`git clone then` 
+`npm i`
+`npm run dev`
